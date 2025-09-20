@@ -1,0 +1,145 @@
+{
+  "nombre_restaurante": "Llenura",
+  "whatsapp": "3215464046",
+  "llamadas": "3025630660",
+  "direccion": "Rolsapi Bello, Calle 53 # 57 b 20",
+  "horarios": "6:00 pm - 11:00 pm",
+  "menu": {
+    "burgers": [
+      {
+        "nombre": "La Eco",
+        "descripcion": "Carne artesanal, queso + adiciones",
+        "precio": 12000
+      },
+      {
+        "nombre": "La Clásica",
+        "descripcion": "Doble carne artesanal, queso y tocineta",
+        "precio": 16000
+      },
+      {
+        "nombre": "Desmechada Deluxe",
+        "descripcion": "Doble carne artesanal, carne desmechada, queso, tocineta",
+        "precio": {
+          "2_carne": 20000,
+          "1_carne": 15000
+        }
+      },
+      {
+        "nombre": "La Broosty",
+        "descripcion": "Doble carne artesanal, pollo desmechado con maicitos y salsas especiales",
+        "precio": {
+          "2_carne": 20000,
+          "1_carne": 15000
+        }
+      },
+      {
+        "nombre": "ChoriKing",
+        "descripcion": "Doble carne artesanal, chorizo artesanal con salsas BBQ",
+        "precio": {
+          "2_carne": 20000,
+          "1_carne": 15000
+        }
+      }
+    ],
+    "salchipapas": [
+      {
+        "tamaño": "Pequeña",
+        "precio": 10000
+      },
+      {
+        "tamaño": "Mediana",
+        "precio": 15000
+      },
+      {
+        "tamaño": "Grande",
+        "precio": 20000
+      },
+      {
+        "tamaño": "XGrande",
+        "precio": 25000
+      }
+    ],
+    "perros": [
+      {
+        "tipo": "Sencillo",
+        "descripcion": "Salchicha y pan, trae queso ripio y ensalada",
+        "precio": 9000
+      },
+      {
+        "tipo": "Súper",
+        "descripcion": "Salchicha y pan, con queso ripio, ensalada, doble queso y doble tocineta",
+        "precio": 15000
+      }
+    ],
+    "extras": [
+      {
+        "nombre": "Punta de Anca / Churrasco / Pechuga",
+        "precio": 25000,
+        "acompañantes": ["papas", "ensalada"]
+      }
+    ],
+    "combo": {
+      "descripcion": "Hamburguesa + Papas + Gaseosa",
+      "precio": 25000
+    },
+    "postres": [
+      {
+        "nombre": "Arepa de queso",
+        "precio": 10000
+      }
+    ],
+    "bebidas": [
+      {
+        "nombre": "Manzana",
+        "precio": 2500
+      },
+      {
+        "nombre": "Colombiana",
+        "precio": 2500
+      }
+    ]
+  },
+
+    "promociones": [
+  {
+    "nombre": "Combo Doble Smash",
+    "descripcion": "2 combos de hamburguesa clasica",
+    "precio": 48000
+  },
+  {
+    "nombre": "Parche Salchipapero",
+    "descripcion": "1 salchipapa grande + papa extra",
+    "precio": 27000
+  },
+  {
+    "nombre": "Dúo Perros Full",
+    "descripcion": "2 perros súper + papa mediana compartida",
+    "precio": 42900
+  },
+  {
+    "nombre": "Plan Económico",
+    "descripcion": "2 perros sencillos + 1 salchipapa mediana",
+    "precio": 30000
+  },
+  {
+    "nombre": "Promoción Familiar",
+    "descripcion": "1 salchipapa XGrande + 3 ecos",
+    "precio": 59900
+  },
+  {
+    "nombre": "Mega SalchiDúo",
+    "descripcion": "2 salchipapas medianas + 1 papa adicional",
+    "precio": 37000
+  },
+  {
+    "nombre": "Perro + Salchi",
+    "descripcion": "1 perro súper + 1 salchipapa pequeña ",
+    "precio": 23000
+  },
+  {
+    "nombre": "Full Papas Lovers",
+    "descripcion": "1 salchipapa grande + 2 papas medianas",
+    "precio": 45000
+  }
+]
+}
